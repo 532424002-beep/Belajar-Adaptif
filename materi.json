@@ -1,0 +1,50 @@
+{
+  "1": {
+    "judul": "Perangkat Input, Output, dan Penyimpanan",
+    "subtopik": [
+      {
+        "judul": "Input dan output",
+        "isi": "Perangkat input memasukkan data ke komputer, contohnya keyboard, mouse, mikrofon, webcam, scanner, dan pemindai barcode. Perangkat output mengeluarkan hasil, contohnya monitor, printer, speaker, dan proyektor. Layar sentuh berfungsi sebagai input sekaligus output."
+      },
+      {
+        "judul": "Penyimpanan",
+        "isi": "Penyimpanan menjaga data dan program tetap ada walau komputer dimatikan, contohnya HDD, SSD, dan flash disk. HDD memakai piringan magnetik berputar dan lebih murah per gigabyte. SSD memakai memori flash tanpa bagian bergerak sehingga umumnya lebih cepat."
+      }
+    ],
+    "contoh": "Di kasir toko, pemindai barcode membaca barang (input), layar menampilkan harga (output), dan SSD menyimpan transaksi (penyimpanan).",
+    "analogi": "Input seperti mata dan telinga, output seperti mulut, penyimpanan seperti lemari arsip.",
+    "pengayaan": "SSD mempercepat saat menyalakan komputer dan membuka aplikasi. HDD cocok untuk arsip besar dengan biaya hemat."
+  },
+  "2": {
+    "judul": "Prosesor (CPU) dan Memori",
+    "subtopik": [
+      {
+        "judul": "CPU",
+        "isi": "CPU adalah otak komputer yang menjalankan instruksi lewat siklus fetch (ambil), decode (terjemahkan), dan execute (kerjakan). ALU mengerjakan hitungan dan logika, sedangkan Control Unit mengatur jalannya instruksi. Kecepatan clock dinyatakan dalam GHz."
+      },
+      {
+        "judul": "Memori",
+        "isi": "Urutan dari yang tercepat: register, cache, RAM, lalu penyimpanan. Makin dekat ke CPU makin cepat tetapi makin kecil. RAM bersifat volatile (isinya hilang saat mati) dan menampung program yang sedang dipakai. ROM menyimpan instruksi dasar yang tetap."
+      }
+    ],
+    "contoh": "Komputer yang lambat saat banyak aplikasi dibuka dapat terbantu dengan menambah RAM.",
+    "analogi": "CPU seperti koki, RAM seperti meja kerja, hard disk seperti lemari arsip.",
+    "pengayaan": "Pada arsitektur von Neumann, program dan data disimpan di memori yang sama. Mengedit video memerlukan CPU berinti banyak dan RAM besar."
+  },
+  "3": {
+    "judul": "Cara Kerja Sistem Komputer",
+    "subtopik": [
+      {
+        "judul": "Alur dan unsur",
+        "isi": "Alur dasar komputer adalah input, proses, output, dengan penyimpanan untuk menyimpan hasil. Unsur sistem komputer terdiri atas hardware (perangkat keras), software (perangkat lunak), dan brainware (pengguna)."
+      },
+      {
+        "judul": "Sistem operasi dan booting",
+        "isi": "Sistem operasi seperti Windows, Linux, dan Android menjadi perantara antara pengguna serta aplikasi dengan perangkat keras. Driver membuat perangkat dikenali. Saat tombol power ditekan, firmware memeriksa perangkat (POST), lalu sistem operasi dimuat dari penyimpanan ke RAM."
+      }
+    ],
+    "contoh": "Saat mengetik surat, data masuk lewat keyboard, diproses CPU dan RAM, tampil di monitor, lalu disimpan ke SSD.",
+    "analogi": "Sistem operasi seperti manajer yang mengatur semua pekerja.",
+    "pengayaan": "Saat baru menyala RAM masih kosong, sehingga CPU memerlukan firmware yang tersimpan tetap."
+  }
+}
